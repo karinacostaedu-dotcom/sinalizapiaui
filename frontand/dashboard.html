@@ -1,0 +1,708 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sinaliza Piauí | Área de Aprendizagem</title>
+
+    <link rel="stylesheet" href="CSS/dashboard.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- MENU LATERAL -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="logo">
+
+                <div class="logo-icon">
+                    🤟
+                </div>
+
+                <div>
+                    <h2>Sinaliza</h2>
+                    <span>Piauí</span>
+                </div>
+
+            </div>
+
+            <div class="menu-title">MENU PRINCIPAL</div>
+
+            <nav class="menu">
+
+                <a href="#" class="menu-item active" data-section="inicio">
+                    <i data-lucide="house"></i>
+                    <span>Início</span>
+                </a>
+
+                <a href="#" class="menu-item" data-section="cursos">
+                    <i data-lucide="book-open"></i>
+                    <span>Mini cursos</span>
+                </a>
+
+                <a href="#" class="menu-item" data-section="jogos">
+                    <i data-lucide="gamepad-2"></i>
+                    <span>Jogos educativos</span>
+                </a>
+
+                <a href="#" class="menu-item" data-section="atividades">
+                    <i data-lucide="clipboard-list"></i>
+                    <span>Atividades</span>
+                </a>
+
+                <a href="#" class="menu-item" data-section="dicionario">
+                    <i data-lucide="languages"></i>
+                    <span>Dicionário de Libras</span>
+                </a>
+
+                <a href="#" class="menu-item" data-section="videos">
+                    <i data-lucide="video"></i>
+                    <span>Videoaulas</span>
+                </a>
+
+                <a href="#" class="menu-item" data-section="desafios">
+                    <i data-lucide="trophy"></i>
+                    <span>Desafios</span>
+                </a>
+
+                <a href="#" class="menu-item" data-section="certificados">
+                    <i data-lucide="graduation-cap"></i>
+                    <span>Certificados</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-bottom">
+
+                <a href="#" class="menu-item" data-section="perfil">
+                    <i data-lucide="user-round"></i>
+                    <span>Meu perfil</span>
+                </a>
+
+                <a href="index.html" class="menu-item logout">
+                    <i data-lucide="log-out"></i>
+                    <span>Sair</span>
+                </a>
+
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO PRINCIPAL -->
+
+        <main class="main-content">
+
+            <!-- CABEÇALHO -->
+
+            <header class="topbar">
+
+                <button class="menu-toggle" id="menuToggle">
+                    ☰
+                </button>
+
+                <div class="welcome">
+
+                    <h2>Olá, estudante! 👋</h2>
+
+                    <p>
+                        Aprender Libras é construir pontes de comunicação.
+                    </p>
+
+                </div>
+
+                <div class="top-actions">
+
+                    <button class="notification">
+                        <i data-lucide="bell"></i>
+                    </button>
+
+                    <div class="user-profile">
+
+                        <div class="avatar">👩‍🎓</div>
+
+                        <div>
+                            <strong>Estudante</strong>
+                            <span>Aprendiz de Libras</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </header>
+
+
+            <!-- SEÇÃO INÍCIO -->
+
+            <section class="page-section active" id="inicio">
+
+                <div class="hero">
+
+                    <div class="hero-text">
+
+                        <span class="tag">🤟 APRENDA LIBRAS</span>
+
+                        <h1>
+                            A comunicação<br>
+                            não tem barreiras!
+                        </h1>
+
+                        <p>
+                            Explore novos sinais, aprenda brincando
+                            e descubra um mundo de possibilidades.
+                        </p>
+
+                        <button class="primary-button" data-go="cursos">
+                            Começar a aprender
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                    <div class="hero-illustration">
+                        🤟
+                        <span>👋</span>
+                        <span>💙</span>
+                    </div>
+
+                </div>
+
+
+                <!-- ESTATÍSTICAS -->
+
+                <div class="stats-grid">
+
+                    <div class="stat-card">
+                        <div class="stat-icon blue">
+                            <i data-lucide="book-open"></i>
+                        </div>
+
+                        <div>
+                            <span>Cursos iniciados</span>
+                            <h2 id="coursesCount">0</h2>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon yellow">
+                            <i data-lucide="gamepad-2"></i>
+                        </div>
+
+                        <div>
+                            <span>Pontos conquistados</span>
+                            <h2 id="pointsCount">0</h2>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon green">
+                            <i data-lucide="trophy"></i>
+                        </div>
+
+                        <div>
+                            <span>Desafios concluídos</span>
+                            <h2 id="challengesCount">0</h2>
+                        </div>
+                    </div>
+
+                    <div class="stat-card">
+                        <div class="stat-icon purple">
+                            <i data-lucide="graduation-cap"></i>
+                        </div>
+
+                        <div>
+                            <span>Certificados</span>
+                            <h2 id="certificatesCount">0</h2>
+                        </div>
+                    </div>
+
+                </div>
+
+
+                <!-- PROGRESSO -->
+
+                <div class="content-grid">
+
+                    <div class="panel progress-panel">
+
+                        <div class="section-heading">
+
+                            <div>
+                                <h2>Seu progresso</h2>
+                                <p>Acompanhe sua evolução na aprendizagem.</p>
+                            </div>
+
+                            <span class="progress-percent" id="progressPercent">
+                                0%
+                            </span>
+
+                        </div>
+
+                        <div class="progress-track">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+
+                        <p class="progress-description">
+                            Continue aprendendo e conquiste novos conhecimentos!
+                        </p>
+
+                    </div>
+
+
+                    <div class="panel daily-panel">
+
+                        <div class="daily-icon">⭐</div>
+
+                        <h3>Meta diária</h3>
+
+                        <p>
+                            Aprenda pelo menos 3 novos sinais hoje!
+                        </p>
+
+                        <button class="outline-button" data-go="dicionario">
+                            Explorar sinais
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- RECURSOS -->
+
+                <div class="section-heading resources-heading">
+
+                    <div>
+                        <h2>Explore a plataforma</h2>
+                        <p>Escolha como deseja aprender hoje.</p>
+                    </div>
+
+                </div>
+
+
+                <div class="features-grid">
+
+                    <div class="feature-card" data-go="cursos">
+
+                        <div class="feature-icon blue">
+                            <i data-lucide="book-open"></i>
+                        </div>
+
+                        <h3>Mini cursos</h3>
+
+                        <p>Aprenda Libras através de aulas organizadas por módulos.</p>
+
+                        <span>Explorar cursos →</span>
+
+                    </div>
+
+
+                    <div class="feature-card" data-go="jogos">
+
+                        <div class="feature-icon orange">
+                            <i data-lucide="gamepad-2"></i>
+                        </div>
+
+                        <h3>Jogos educativos</h3>
+
+                        <p>Aprenda brincando com jogos interativos.</p>
+
+                        <span>Jogar agora →</span>
+
+                    </div>
+
+
+                    <div class="feature-card" data-go="atividades">
+
+                        <div class="feature-icon green">
+                            <i data-lucide="clipboard-list"></i>
+                        </div>
+
+                        <h3>Atividades</h3>
+
+                        <p>Teste seus conhecimentos com exercícios.</p>
+
+                        <span>Praticar →</span>
+
+                    </div>
+
+
+                    <div class="feature-card" data-go="dicionario">
+
+                        <div class="feature-icon purple">
+                            <i data-lucide="languages"></i>
+                        </div>
+
+                        <h3>Dicionário de Libras</h3>
+
+                        <p>Pesquise palavras e descubra seus sinais.</p>
+
+                        <span>Consultar →</span>
+
+                    </div>
+
+
+                    <div class="feature-card" data-go="videos">
+
+                        <div class="feature-icon red">
+                            <i data-lucide="video"></i>
+                        </div>
+
+                        <h3>Videoaulas</h3>
+
+                        <p>Aprenda observando a execução dos sinais.</p>
+
+                        <span>Assistir →</span>
+
+                    </div>
+
+
+                    <div class="feature-card" data-go="desafios">
+
+                        <div class="feature-icon yellow">
+                            <i data-lucide="trophy"></i>
+                        </div>
+
+                        <h3>Desafios</h3>
+
+                        <p>Supere desafios e conquiste pontos.</p>
+
+                        <span>Participar →</span>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- MINI CURSOS -->
+
+            <section class="page-section" id="cursos">
+
+                <div class="page-title">
+                    <span>📚 APRENDIZAGEM</span>
+                    <h1>Mini cursos de Libras</h1>
+                    <p>Aprenda no seu ritmo, uma aula de cada vez.</p>
+                </div>
+
+                <div class="courses-grid" id="coursesGrid"></div>
+
+            </section>
+
+
+            <!-- JOGOS -->
+
+            <section class="page-section" id="jogos">
+
+                <div class="page-title">
+                    <span>🎮 DIVERSÃO E APRENDIZADO</span>
+                    <h1>Jogos educativos</h1>
+                    <p>Aprender Libras também pode ser divertido!</p>
+                </div>
+
+                <div class="game-box">
+
+                    <div class="game-header">
+                        <h2>🎯 Acerte o significado!</h2>
+                        <span id="gameScore">0 pontos</span>
+                    </div>
+
+                    <p class="game-instruction">
+                        Qual palavra corresponde ao sinal apresentado?
+                    </p>
+
+                    <div class="game-sign" id="gameSign">
+                        👋
+                    </div>
+
+                    <h2 id="gameQuestion">O que este sinal representa?</h2>
+
+                    <div class="answers-grid" id="gameAnswers"></div>
+
+                    <p id="gameFeedback"></p>
+
+                    <button class="primary-button" id="nextQuestion">
+                        Próxima pergunta →
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- ATIVIDADES -->
+
+            <section class="page-section" id="atividades">
+
+                <div class="page-title">
+                    <span>✍️ PRATIQUE</span>
+                    <h1>Atividades educativas</h1>
+                    <p>Exercite seus conhecimentos sobre Libras.</p>
+                </div>
+
+                <div class="activity-card">
+
+                    <h2>Desafio de conhecimentos</h2>
+
+                    <p>Qual é a principal finalidade da Libras?</p>
+
+                    <div class="activity-options">
+
+                        <button class="activity-answer">
+                            Ser uma língua de comunicação visual e gestual.
+                        </button>
+
+                        <button class="activity-answer">
+                            Ser apenas um conjunto de gestos.
+                        </button>
+
+                        <button class="activity-answer">
+                            Substituir todas as línguas faladas.
+                        </button>
+
+                    </div>
+
+                    <p id="activityFeedback"></p>
+
+                </div>
+
+            </section>
+
+
+            <!-- DICIONÁRIO -->
+
+            <section class="page-section" id="dicionario">
+
+                <div class="page-title">
+                    <span>🤟 VOCABULÁRIO</span>
+                    <h1>Dicionário de Libras</h1>
+                    <p>Descubra novas palavras e seus sinais.</p>
+                </div>
+
+                <div class="dictionary-box">
+
+                    <div class="search-box">
+
+                        <i data-lucide="search"></i>
+
+                        <input type="text"
+                            id="dictionarySearch"
+                            placeholder="Pesquise uma palavra...">
+
+                    </div>
+
+                    <div class="dictionary-grid" id="dictionaryGrid"></div>
+
+                </div>
+
+            </section>
+
+
+            <!-- VIDEOAULAS -->
+
+            <section class="page-section" id="videos">
+
+                <div class="page-title">
+                    <span>🎬 APRENDA VISUALMENTE</span>
+                    <h1>Videoaulas</h1>
+                    <p>Assista às demonstrações e pratique os sinais.</p>
+                </div>
+
+                <div class="videos-grid">
+
+                    <div class="video-card">
+                        <div class="video-thumb">🤟</div>
+                        <h3>Conhecendo a Libras</h3>
+                        <p>Introdução à Língua Brasileira de Sinais.</p>
+                        <a href="https://www.youtube.com/results?search_query=introducao+a+libras"
+                            target="_blank">Assistir aula →</a>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumb">🖐️</div>
+                        <h3>Alfabeto manual</h3>
+                        <p>Conheça as letras representadas pelas mãos.</p>
+                        <a href="https://www.youtube.com/results?search_query=alfabeto+manual+libras"
+                            target="_blank">Assistir aula →</a>
+                    </div>
+
+                    <div class="video-card">
+                        <div class="video-thumb">👋</div>
+                        <h3>Saudações em Libras</h3>
+                        <p>Aprenda a cumprimentar e iniciar conversas.</p>
+                        <a href="https://www.youtube.com/results?search_query=saudacoes+em+libras"
+                            target="_blank">Assistir aula →</a>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- DESAFIOS -->
+
+            <section class="page-section" id="desafios">
+
+                <div class="page-title">
+                    <span>🏆 CONQUISTE</span>
+                    <h1>Desafios e conquistas</h1>
+                    <p>Complete missões e avance na sua jornada.</p>
+                </div>
+
+                <div class="challenge-list">
+
+                    <div class="challenge-card">
+                        <span>🖐️</span>
+                        <div>
+                            <h3>Primeiros sinais</h3>
+                            <p>Aprenda cinco sinais em Libras.</p>
+                        </div>
+                        <button class="complete-challenge">Concluir</button>
+                    </div>
+
+                    <div class="challenge-card">
+                        <span>📚</span>
+                        <div>
+                            <h3>Estudante dedicado</h3>
+                            <p>Complete seu primeiro módulo.</p>
+                        </div>
+                        <button class="complete-challenge">Concluir</button>
+                    </div>
+
+                    <div class="challenge-card">
+                        <span>🎯</span>
+                        <div>
+                            <h3>Conhecimento em ação</h3>
+                            <p>Acerte três perguntas no jogo educativo.</p>
+                        </div>
+                        <button class="complete-challenge">Concluir</button>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CERTIFICADOS -->
+
+            <section class="page-section" id="certificados">
+
+                <div class="page-title">
+                    <span>🎓 SUA CONQUISTA</span>
+                    <h1>Meus certificados</h1>
+                    <p>Veja suas conquistas na plataforma.</p>
+                </div>
+
+                <div class="certificate-box">
+
+                    <div class="certificate-icon">🏆</div>
+
+                    <h2>Seu certificado começa aqui!</h2>
+
+                    <p>
+                        Conclua o mini curso de Introdução à Libras
+                        para liberar seu certificado.
+                    </p>
+
+                    <button class="primary-button" id="certificateButton">
+                        Ver certificado
+                    </button>
+
+                    <div id="certificateArea" class="certificate-area">
+
+                        <div class="certificate">
+
+                            <h1>SINALIZA PIAUÍ</h1>
+
+                            <span>CERTIFICADO DE CONCLUSÃO</span>
+
+                            <h2>Certificamos que</h2>
+
+                            <h1>Estudante</h1>
+
+                            <p>
+                                concluiu o curso de Introdução à Libras
+                                na plataforma Sinaliza Piauí.
+                            </p>
+
+                            <p>Carga horária: 10 horas</p>
+
+                            <p id="certificateDate"></p>
+
+                            <h3>Sinaliza Piauí</h3>
+
+                        </div>
+
+                        <button class="primary-button" onclick="window.print()">
+                            Imprimir certificado
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PERFIL -->
+
+            <section class="page-section" id="perfil">
+
+                <div class="page-title">
+                    <span>👤 MINHA CONTA</span>
+                    <h1>Meu perfil</h1>
+                    <p>Acompanhe sua jornada de aprendizagem.</p>
+                </div>
+
+                <div class="profile-card">
+
+                    <div class="profile-avatar">👩‍🎓</div>
+
+                    <h2>Estudante</h2>
+
+                    <p>Aprendiz de Libras</p>
+
+                    <div class="profile-details">
+                        <p>⭐ Pontuação: <strong id="profilePoints">0</strong></p>
+                        <p>📚 Cursos iniciados: <strong id="profileCourses">0</strong></p>
+                        <p>🏆 Desafios: <strong id="profileChallenges">0</strong></p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <footer>
+                <p>© 2026 Sinaliza Piauí | Educação e inclusão para todos 🤟</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <script src="JS/dashboard.js"></script>
+
+    <script>
+        lucide.createIcons();
+    </script>
+
+</body>
+
+</html>
